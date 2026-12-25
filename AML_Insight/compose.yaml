@@ -1,0 +1,11 @@
+services:
+  aml-insight:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      AML_DB_PATH: /storage/aml_insight.db
+    volumes:
+      - aml-storage:/storage
+volumes:
+  aml-storage:
